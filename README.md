@@ -2,8 +2,7 @@
 
 A scalable web application with authentication and dashboard, built with Next.js, PostgreSQL, and JWT authentication.
 
-## 🚀 Live Demo
-[Add your deployment link here if deployed]
+
 
 ## 📋 Features
 
@@ -50,4 +49,3 @@ A scalable web application with authentication and dashboard, built with Next.js
 ### Database
 - **Neon** (Serverless PostgreSQL)
 
-## 📁 Project Structure
